@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Windows Optimizer/Windows Optimizer.vcxproj" Id="1cfef55b-0c1e-4641-92fb-f24bb206b072" />
+</Solution>
